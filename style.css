@@ -15,7 +15,7 @@
   object-fit: cover;
   z-index: -1;
   pointer-events: none;
-  filter: brightness(0.65); /* 動画が明るすぎる場合の暗さ調整（不要なら削除） */
+  filter: brightness(0.65);
 }
 
 html, body {
