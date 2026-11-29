@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GUITAR TUNER</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<video class="bg-video" autoplay muted loop playsinline>
+  <source src="background.mp4" type="video/mp4">
+</video>
+
+<div class="tuner-card">
+  <div class="header">
+    <div class="title">GUITAR TUNER</div>
+    <div class="tuning-switch">
+      <button type="button" class="tuning-btn" data-preset="regular">E A D G B E</button>
+      <button type="button" class="tuning-btn active" data-preset="fsharp">F# A# D# G# C# F</button>
+    </div>
+  </div>
+
+  <div class="note-area">
+    <div id="noteDisplay" class="note-display">—</div>
+    <div id="subInfo" class="sub-info">0.0 Hz &nbsp;|&nbsp; 0 ct</div>
+  </div>
+
+  <div id="meterWrap" class="meter-wrap">
+    <div class="meter-track">
+      <div class="meter-center"></div>
+      <div id="meterDot" class="meter-dot"></div>
+    </div>
+  </div>
+
+  <button type="button" id="startBtn" class="start-btn">START</button>
+  <div id="errorMsg" class="error-msg"></div>
+
+  <div class="divider"></div>
+
+  <div class="footer">
+    <div id="stringsRow" class="strings-row"></div>
+    <button type="button" id="modeBtn" class="mode-btn">MODE: AUTO</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
