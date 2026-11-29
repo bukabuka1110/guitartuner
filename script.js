@@ -233,7 +233,7 @@
       if (match && Math.abs(match.cents) <= 60) {
         const { target, effectiveFreq, cents } = match;
         const clamped = Math.max(-50, Math.min(50, cents));
-        const percent = 50 + clamped; // 0%〜100%
+        const percent = 50 + clamped;
         const inTune = Math.abs(cents) <= 3;
 
         noteDisplay.textContent = target.note;
@@ -291,7 +291,7 @@
 
       const source = audioCtx.createMediaStreamSource(mediaStream);
       const gainNode = audioCtx.createGain();
-      gainNode.gain.value = 5.0; // 生音でも拾えるよう5倍ブースト
+      gainNode.gain.value = 5.0;
 
       analyser = audioCtx.createAnalyser();
       analyser.fftSize = 8192;
@@ -305,7 +305,7 @@
       startBtn.classList.add("running");
       updateLoop();
     } catch (err) {
-      errorMsg.textContent = "マイクへのアクセスが許可されていません";
+      errorMsg.textContent = "マイクへのアクセスが許可されていません（Googleサイト直接貼付では制限される場合があります）";
       errorMsg.style.display = "block";
     }
   }
@@ -316,6 +316,3 @@
   renderStrings();
   updateModeUI();
 })();
-```[cite: 1]
-
-`index.html`、`style.css`、`script.js`、背景動画の `background.mp4` を同じフォルダに並べて配置すればそのまま動きます[cite: 1]。
