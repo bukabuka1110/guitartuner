@@ -305,7 +305,7 @@
       startBtn.classList.add("running");
       updateLoop();
     } catch (err) {
-      errorMsg.textContent = "マイクへのアクセスが許可されていません（Googleサイト直接貼付では制限される場合があります）";
+      errorMsg.textContent = "マイクへのアクセスが許可されていません";
       errorMsg.style.display = "block";
     }
   }
